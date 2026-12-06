@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ai-assessment
+
+registration:
+  enroll:
+    max-count: 10
+  waitlist:
+    max-count: 15
+  # Learners that must never be moved into ENROLLED (neither by direct request nor by waitlist promotion)
+  ineligible-learners:
+    - LEARNER-101
+    - LEARNER-202
